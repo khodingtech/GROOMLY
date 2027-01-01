@@ -119,3 +119,23 @@ The `@mediapipe/tasks-vision` package and both bundled MediaPipe model assets ar
 - Tests: `tests/` and `e2e/`
 
 There are no development seed records: a new browser starts with an honest empty state. The previous Supabase foundation is not referenced by this static application; no Supabase credential is needed by the app.
+
+<!-- KHODING-CORPORATE-FOOTER:BEGIN -->
+---
+
+<p align="center">
+  <a href="https://github.com/khodingtech"><img src="docs/brand/khoding-technologies.webp" width="320" alt="Khoding Technologies official corporate logo"></a>
+</p>
+
+<p align="center">
+  <strong>Khoding Technologies</strong><br>
+  South Africa
+</p>
+
+<p align="center">
+  <strong>Contact &amp; enquiries:</strong> <a href="https://github.com/khodingtech">@khodingtech on GitHub</a><br>
+  <a href="https://github.com/khodingtech?tab=repositories">Product portfolio</a> · <a href="LICENSE">Proprietary — all rights reserved</a>
+</p>
+
+<p align="center"><sub>Corporate identity: Khoding Technologies. The project is governed by its linked license; third-party materials retain their respective terms.</sub></p>
+<!-- KHODING-CORPORATE-FOOTER:END -->
