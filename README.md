@@ -1,6 +1,8 @@
-# Groomly 0.1.0
+# GROOMLY · 0.1.0
 
 **Your growth. Your routine. Your confidence.** A browser-first grooming journal by Khoding Technologies.
+
+**License:** [Proprietary — all rights reserved](LICENSE). Third-party components retain their own license terms.
 
 ## Product boundaries
 
