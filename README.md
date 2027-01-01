@@ -1,6 +1,30 @@
-# GROOMLY · 0.1.0
+<p align="center">
+  <img src="public/groomly-official.webp" width="144" alt="Official Groomly brand logo">
+</p>
 
-**Your growth. Your routine. Your confidence.** A browser-first grooming journal by Khoding Technologies.
+<h1 align="center">GROOMLY</h1>
+
+<p align="center">
+  <strong>Your growth. Your routine. Your confidence.</strong><br>
+  Khoding Technologies · South Africa
+</p>
+
+<p align="center">
+  <a href="#product-boundaries"><img src="https://img.shields.io/badge/Version-0.1.0-477957?style=flat-square" alt="Version: 0.1.0"></a>
+  <a href="#product-boundaries"><img src="https://img.shields.io/badge/Stage-MVP-799e86?style=flat-square" alt="Stage: MVP"></a>
+  <a href="#architecture"><img src="https://img.shields.io/badge/Local--first-IndexedDB-168878?style=flat-square" alt="Local-first: IndexedDB"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Proprietary-555555?style=flat-square" alt="License: Proprietary"></a>
+</p>
+
+<p align="center">
+  <a href="#local-development-and-checks"><strong>Get started</strong></a> ·
+  <a href="#screens">Features</a> ·
+  <a href="#product-boundaries">Privacy</a> ·
+  <a href="#deployment">Deployment</a> ·
+  <a href="LICENSE">License</a>
+</p>
+
+A browser-first grooming journal by Khoding Technologies.
 
 **License:** [Proprietary — all rights reserved](LICENSE). Third-party components retain their own license terms.
 
